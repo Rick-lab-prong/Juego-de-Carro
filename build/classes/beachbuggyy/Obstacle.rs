@@ -1,0 +1,1 @@
+beachbuggy.Obstacle
